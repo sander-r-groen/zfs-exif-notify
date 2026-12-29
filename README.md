@@ -1,0 +1,1 @@
+Polls an HTTP endpoint publishing ZFS scrub and photo EXIF archive metadata, printing summary counts with a quiet -q flag option.
